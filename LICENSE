@@ -1,0 +1,62 @@
+MIT License
+
+Copyright (c) 2025 Olatunji Oluwatobiloba Franklin
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+## 🍎 Apple Research Acknowledgment
+
+This project is inspired by and aligns with Apple's published research on privacy-preserving machine learning:
+
+- "Learning with Privacy at Scale" (Apple, 2017)
+- Apple's Core ML Privacy Framework
+- Federated Learning research publications
+
+While this implementation is independent, it follows Apple's privacy-first principles and architectural patterns.
+
+## 📊 Dataset Attribution
+
+This project uses the MovieLens dataset for demonstration purposes:
+- MovieLens 100K Dataset
+- GroupLens Research (University of Minnesota)
+- Used under academic and research license terms
+
+## 🔒 Privacy Commitment
+
+This software is designed with privacy-by-design principles:
+- No personal data collection without explicit consent
+- Data minimization and local processing
+- Compliance with GDPR, CCPA, and other privacy regulations
+- Transparent privacy practices
+
+## 🤝 Contributing
+
+By contributing to this project, you agree that your contributions will be licensed under the same MIT License.
+
+## 📞 Contact
+
+For questions about licensing, privacy practices, or commercial use:
+- GitHub: [olatunjitobiloba](https://github.com/olatunjitobiloba)
+- LinkedIn: [Olatunji Tobiloba](https://www.linkedin.com/in/olatunji-oluwatobiloba-186659291/)
+- Email: olatunjitobiloba05@gmail.com
+
+---
+
