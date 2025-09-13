@@ -626,7 +626,7 @@ If you use this project in your research or work, please cite:
   title={FedRec: Privacy-First Federated Learning Recommendation Engine},
   author={Your Name},
   year={2025},
-  url={https://github.com/olatunjitobiloba/fedrec},
+  url={https://github.com/olatunjitobiloba/FedRec-Privacy-First-Recommendation-Engine},
   note={Enterprise-grade federated learning with differential privacy}
 }
 ```
